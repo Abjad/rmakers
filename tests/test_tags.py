@@ -27,10 +27,9 @@ def test_tags_01():
 
     pairs = [(4, 8), (3, 8), (4, 8), (3, 8)]
     lilypond_file = make_lilypond_file(pairs)
-    string = abjad.lilypond(lilypond_file["Score"], tags=True)
+    string = abjad.lilypond(lilypond_file["Score"], keep_tags=True)
 
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \context Score = "Score"
         {
             \context RhythmicStaff = "Staff"
@@ -186,8 +185,7 @@ def test_tags_01():
                 }
             }
         }
-        """
-    )
+        """)
 
 
 def test_tags_02():
@@ -221,10 +219,9 @@ def test_tags_02():
 
     pairs = [(8, 8), (4, 8), (6, 8)]
     lilypond_file = make_lilypond_file(pairs)
-    string = abjad.lilypond(lilypond_file["Score"], tags=True)
+    string = abjad.lilypond(lilypond_file["Score"], keep_tags=True)
 
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \context Score = "Score"
         {
             \context RhythmicStaff = "Staff"
@@ -296,8 +293,7 @@ def test_tags_02():
                 }
             }
         }
-        """
-    )
+        """)
 
 
 def test_tags_03():
@@ -322,10 +318,9 @@ def test_tags_03():
 
     pairs = [(3, 8), (4, 8), (3, 8), (4, 8)]
     lilypond_file = make_lilypond_file(pairs)
-    string = abjad.lilypond(lilypond_file["Score"], tags=True)
+    string = abjad.lilypond(lilypond_file["Score"], keep_tags=True)
 
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \context Score = "Score"
         {
             \context RhythmicStaff = "Staff"
@@ -443,8 +438,7 @@ def test_tags_03():
                 }
             }
         }
-        """
-    )
+        """)
 
 
 def test_tags_04():
@@ -467,10 +461,9 @@ def test_tags_04():
 
     pairs = [(1, 2), (3, 8), (5, 16), (5, 16)]
     lilypond_file = make_lilypond_file(pairs)
-    string = abjad.lilypond(lilypond_file["Score"], tags=True)
+    string = abjad.lilypond(lilypond_file["Score"], keep_tags=True)
 
-    assert string == abjad.string.normalize(
-        r"""
+    assert string == abjad.string.normalize(r"""
         \context Score = "Score"
         {
             \context RhythmicStaff = "Staff"
@@ -568,5 +561,4 @@ def test_tags_04():
                 }
             }
         }
-        """
-    )
+        """)
