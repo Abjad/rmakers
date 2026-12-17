@@ -3,10 +3,16 @@ rmakers 3.31
 
 [![Python 3.12](
     https://img.shields.io/badge/python-3.12-blue.svg)](
-    https://www.python.org/downloads/release/python-312/)
+    https://www.python.org/downloads/release/python-3120/)
 [![Python 3.13](
     https://img.shields.io/badge/python-3.13-blue.svg)](
-    https://www.python.org/downloads/release/python-313/)
+    https://www.python.org/downloads/release/python-3130/)
+[![Python 3.14](
+    https://img.shields.io/badge/python-3.14-blue.svg)](
+    https://www.python.org/downloads/release/python-3140/)
+[![Python 3.15](
+    https://img.shields.io/badge/python-3.15-blue.svg)](
+    https://www.python.org/downloads/release/python-3150/)
 ![Build Status](
     https://github.com/Abjad/rmakers/actions/workflows/main.yml/badge.svg)
 [![Code style: black](
