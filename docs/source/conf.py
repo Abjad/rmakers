@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.abspath("../../source"))
 
 autodoc_member_order = "groupwise"
 
-copyright = "2008-2025, Trevor Bača."
+copyright = "2008-2027, Trevor Bača."
 
 extensions = [
     "abjad.ext.sphinx",
