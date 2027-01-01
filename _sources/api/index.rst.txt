@@ -13,16 +13,12 @@ rmakers API
 .. rubric:: :ref:`rmakers <rmakers>`
    :class: section-header
 
-Rhythm-makers.
-
 .. raw:: html
 
    <hr/>
 
 .. rubric:: :ref:`rmakers.classes <rmakers--classes>`
    :class: section-header
-
-The rmakers classes.
 
 .. raw:: html
 
@@ -66,8 +62,6 @@ The rmakers classes.
 
 .. rubric:: :ref:`rmakers.functions <rmakers--functions>`
    :class: section-header
-
-The rmakers functions.
 
 .. raw:: html
 
@@ -119,8 +113,6 @@ The rmakers functions.
 .. rubric:: :ref:`rmakers.makers <rmakers--makers>`
    :class: section-header
 
-Makers.
-
 .. raw:: html
 
    <hr/>
@@ -146,8 +138,6 @@ Makers.
 .. rubric:: :ref:`rmakers.regression <rmakers--regression>`
    :class: section-header
 
-Regression.
-
 .. raw:: html
 
    <hr/>
@@ -166,8 +156,6 @@ Regression.
 
 .. rubric:: :ref:`rmakers.state <rmakers--state>`
    :class: section-header
-
-Examples that show how to work with rmakers in a statal way.
 
 .. raw:: html
 

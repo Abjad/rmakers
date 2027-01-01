@@ -6,21 +6,20 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>state &mdash; rmakers  documentation</title>
+  <title>state &mdash; rmakers 4.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/abjad.css?v=582143d1" />
       <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
       <link rel="stylesheet" type="text/css" href="../../_static/uqbar.css?v=e6773f5c" />
 
   
-    <link rel="canonical" href="https://abjad.github.io/rmakersapi/rmakers/state.html"/>
+    <link rel="canonical" href="https://abjad.github.io/rmakers/api/rmakers/state.html" />
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="../../_static/doctools.js?v=9bcbadda"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-      <script src="../../_static/ga.js"></script>
+      <script src="../../_static/documentation_options.js?v=9f5556dd"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../_static/toggleprompt.js?v=5801b3bb"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -32,11 +31,11 @@
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #BB2299" >
+        <div class="wy-side-nav-search"  style="background: #004488" >
 
 
     <a href="../../index.html" class="icon icon-home" alt="Documentation
-    Home"> rmakers 3.31
+    Home"> rmakers 4.0
 
 
 
@@ -63,7 +62,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #BB2299" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #004488" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="../../index.html">rmakers</a>
       </nav>
@@ -105,7 +104,7 @@
 <span class="gp">... </span>    <span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">rmakers</span><span class="o">.</span><span class="n">docs</span><span class="o">.</span><span class="n">make_example_lilypond_file</span><span class="p">(</span>
 <span class="gp">... </span>        <span class="n">tuplets</span><span class="p">,</span> <span class="n">time_signatures</span>
 <span class="gp">... </span>    <span class="p">)</span>
-<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">&quot;Voice&quot;</span><span class="p">]</span>
+<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">"Voice"</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">override_tuplet_number_text_duration_markup</span><span class="p">(</span><span class="n">tuplets</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">leaf_lists</span> <span class="o">=</span> <span class="p">[</span><span class="n">_</span><span class="p">[:]</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">tuplets</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">attach_beams_to_runs_by_leaf_list</span><span class="p">(</span><span class="n">leaf_lists</span><span class="p">)</span>
@@ -116,37 +115,37 @@
 </div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">make_statal_accelerandi</span><span class="p">(</span><span class="n">pairs</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-28065d12d0908090f9e1a31b5925a25502674e31535b232b7d44dea9b783e845.ly"><img src="../../_images/lilypond-28065d12d0908090f9e1a31b5925a25502674e31535b232b7d44dea9b783e845.cropped.svg"/></a>
+    <a href="../../_images/lilypond-bd82dc7e2a240e08c2cbd127f69834ef3c4dea355f303f09778f550f998313e8.ly"><img src="../../_images/lilypond-bd82dc7e2a240e08c2cbd127f69834ef3c4dea355f303f09778f550f998313e8.cropped.svg"/></a>
 </div><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">state</span>
-<span class="go">{&#39;durations_consumed&#39;: 3, &#39;logical_ties_produced&#39;: 17}</span>
+<span class="go">{'durations_consumed': 3, 'logical_ties_produced': 17}</span>
 </pre></div>
 </div>
 <p>Advances 3 durations; then consumes another 3 durations:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">make_statal_accelerandi</span><span class="p">(</span><span class="n">pairs</span><span class="p">,</span> <span class="n">previous_state</span><span class="o">=</span><span class="n">state</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-04cb6ccc4cbac47713a523a6f118de8844bfc198b9b52a698ae635811661d8d6.ly"><img src="../../_images/lilypond-04cb6ccc4cbac47713a523a6f118de8844bfc198b9b52a698ae635811661d8d6.cropped.svg"/></a>
+    <a href="../../_images/lilypond-0bbe52dd0d6491df6e34d05747fd709b59b60a39f8fc8253e9a4f368692109dc.ly"><img src="../../_images/lilypond-0bbe52dd0d6491df6e34d05747fd709b59b60a39f8fc8253e9a4f368692109dc.cropped.svg"/></a>
 </div><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">state</span>
-<span class="go">{&#39;durations_consumed&#39;: 6, &#39;logical_ties_produced&#39;: 36}</span>
+<span class="go">{'durations_consumed': 6, 'logical_ties_produced': 36}</span>
 </pre></div>
 </div>
 <p>Advances 6 durations; then consumes another 3 durations:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">make_statal_accelerandi</span><span class="p">(</span><span class="n">pairs</span><span class="p">,</span> <span class="n">previous_state</span><span class="o">=</span><span class="n">state</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-28065d12d0908090f9e1a31b5925a25502674e31535b232b7d44dea9b783e845.ly"><img src="../../_images/lilypond-28065d12d0908090f9e1a31b5925a25502674e31535b232b7d44dea9b783e845.cropped.svg"/></a>
+    <a href="../../_images/lilypond-bd82dc7e2a240e08c2cbd127f69834ef3c4dea355f303f09778f550f998313e8.ly"><img src="../../_images/lilypond-bd82dc7e2a240e08c2cbd127f69834ef3c4dea355f303f09778f550f998313e8.cropped.svg"/></a>
 </div><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">state</span>
-<span class="go">{&#39;durations_consumed&#39;: 9, &#39;logical_ties_produced&#39;: 53}</span>
+<span class="go">{'durations_consumed': 9, 'logical_ties_produced': 53}</span>
 </pre></div>
 </div>
 </div>
@@ -168,7 +167,7 @@
 <span class="gp">... </span>    <span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">rmakers</span><span class="o">.</span><span class="n">docs</span><span class="o">.</span><span class="n">make_example_lilypond_file</span><span class="p">(</span>
 <span class="gp">... </span>        <span class="n">tuplets</span><span class="p">,</span> <span class="n">time_signatures</span>
 <span class="gp">... </span>    <span class="p">)</span>
-<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">&quot;Voice&quot;</span><span class="p">]</span>
+<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">"Voice"</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">leaf_lists</span> <span class="o">=</span> <span class="p">[</span><span class="n">_</span><span class="p">[:]</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">tuplets</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">attach_beams_to_runs_by_leaf_list</span><span class="p">(</span><span class="n">leaf_lists</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">extract_trivial_tuplets</span><span class="p">(</span><span class="n">tuplets</span><span class="p">)</span>
@@ -178,25 +177,25 @@
 </div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">make_lilypond_file</span><span class="p">(</span><span class="n">pairs</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-ab813ea14b65b71db24258f1aec5c97be82c4d565b58e4f099d1e6aed5d3d601.ly"><img src="../../_images/lilypond-ab813ea14b65b71db24258f1aec5c97be82c4d565b58e4f099d1e6aed5d3d601.cropped.svg"/></a>
+    <a href="../../_images/lilypond-48fb4f0d5b0239d33f96d47cd9293e253f49409d03e82dc7553dc94e052959d8.ly"><img src="../../_images/lilypond-48fb4f0d5b0239d33f96d47cd9293e253f49409d03e82dc7553dc94e052959d8.cropped.svg"/></a>
 </div><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">state</span>
-<span class="go">{&#39;durations_consumed&#39;: 5, &#39;logical_ties_produced&#39;: 15}</span>
+<span class="go">{'durations_consumed': 5, 'logical_ties_produced': 15}</span>
 </pre></div>
 </div>
 <p>Advances 5 durations; then consumes another 5 durations:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">make_lilypond_file</span><span class="p">(</span><span class="n">pairs</span><span class="p">,</span> <span class="n">previous_state</span><span class="o">=</span><span class="n">state</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-3edee951426572d851820a6c52f9f9c44246bd702b35fab8754866eee0d17d10.ly"><img src="../../_images/lilypond-3edee951426572d851820a6c52f9f9c44246bd702b35fab8754866eee0d17d10.cropped.svg"/></a>
+    <a href="../../_images/lilypond-dfcea6431edf912b08bc57880bfdaaf89214953b18891fb4580f7ff17f3f8bcb.ly"><img src="../../_images/lilypond-dfcea6431edf912b08bc57880bfdaaf89214953b18891fb4580f7ff17f3f8bcb.cropped.svg"/></a>
 </div><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">state</span>
-<span class="go">{&#39;durations_consumed&#39;: 10, &#39;logical_ties_produced&#39;: 29}</span>
+<span class="go">{'durations_consumed': 10, 'logical_ties_produced': 29}</span>
 </pre></div>
 </div>
 </div>
@@ -232,18 +231,18 @@
 output <code class="docutils literal notranslate"><span class="pre">state</span></code>:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">make_lilypond_file</span><span class="p">(</span><span class="n">pairs</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-c40e72b3a4f5683ac4c0085781177ceead2f7c7b3438f5fac501270c35739a87.ly"><img src="../../_images/lilypond-c40e72b3a4f5683ac4c0085781177ceead2f7c7b3438f5fac501270c35739a87.cropped.svg"/></a>
+    <a href="../../_images/lilypond-9b8e49779095a2fc057a7dc4687702aa00af939b6cc3552bfc89e8ba608c33ef.ly"><img src="../../_images/lilypond-9b8e49779095a2fc057a7dc4687702aa00af939b6cc3552bfc89e8ba608c33ef.cropped.svg"/></a>
 </div><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">item</span> <span class="ow">in</span> <span class="n">state</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
 <span class="gp">... </span>    <span class="n">item</span>
 <span class="gp">... </span>
-<span class="go">(&#39;durations_consumed&#39;, 4)</span>
-<span class="go">(&#39;incomplete_last_note&#39;, True)</span>
-<span class="go">(&#39;logical_ties_produced&#39;, 8)</span>
-<span class="go">(&#39;talea_weight_consumed&#39;, 31)</span>
+<span class="go">('durations_consumed', 4)</span>
+<span class="go">('incomplete_last_note', True)</span>
+<span class="go">('logical_ties_produced', 8)</span>
+<span class="go">('talea_weight_consumed', 31)</span>
 </pre></div>
 </div>
 </div>
@@ -254,18 +253,18 @@ and 32 counts. This equals 8 durations and 63 counts consumed so far,
 as shown in output <code class="docutils literal notranslate"><span class="pre">state</span></code>:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">make_lilypond_file</span><span class="p">(</span><span class="n">pairs</span><span class="p">,</span> <span class="n">previous_state</span><span class="o">=</span><span class="n">state</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-d2c44c24fa2b756f6eee572aa55005cfe33d40b246c279624761fa6329c2f015.ly"><img src="../../_images/lilypond-d2c44c24fa2b756f6eee572aa55005cfe33d40b246c279624761fa6329c2f015.cropped.svg"/></a>
+    <a href="../../_images/lilypond-cd3cf6fe544bb21be727a6e611aad180e0d70ee97636b38b07d5b2e397f6f113.ly"><img src="../../_images/lilypond-cd3cf6fe544bb21be727a6e611aad180e0d70ee97636b38b07d5b2e397f6f113.cropped.svg"/></a>
 </div><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">item</span> <span class="ow">in</span> <span class="n">state</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
 <span class="gp">... </span>    <span class="n">item</span>
 <span class="gp">... </span>
-<span class="go">(&#39;durations_consumed&#39;, 8)</span>
-<span class="go">(&#39;incomplete_last_note&#39;, True)</span>
-<span class="go">(&#39;logical_ties_produced&#39;, 16)</span>
-<span class="go">(&#39;talea_weight_consumed&#39;, 63)</span>
+<span class="go">('durations_consumed', 8)</span>
+<span class="go">('incomplete_last_note', True)</span>
+<span class="go">('logical_ties_produced', 16)</span>
+<span class="go">('talea_weight_consumed', 63)</span>
 </pre></div>
 </div>
 </div>
@@ -276,17 +275,17 @@ and 33 counts. This equals 12 durations and 96 counts consumed so far,
 as shown in output <code class="docutils literal notranslate"><span class="pre">state</span></code>:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">make_lilypond_file</span><span class="p">(</span><span class="n">pairs</span><span class="p">,</span> <span class="n">previous_state</span><span class="o">=</span><span class="n">state</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-1f4c57c9ffa46e257c988d1354c143bcaf30dedbc1da76d6f2634ddb2155966f.ly"><img src="../../_images/lilypond-1f4c57c9ffa46e257c988d1354c143bcaf30dedbc1da76d6f2634ddb2155966f.cropped.svg"/></a>
+    <a href="../../_images/lilypond-b613fe2f2647cda1a0cdef0ce7107c21d9f2a0eada6411581537631391cc8290.ly"><img src="../../_images/lilypond-b613fe2f2647cda1a0cdef0ce7107c21d9f2a0eada6411581537631391cc8290.cropped.svg"/></a>
 </div><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">item</span> <span class="ow">in</span> <span class="n">state</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
 <span class="gp">... </span>    <span class="n">item</span>
 <span class="gp">... </span>
-<span class="go">(&#39;durations_consumed&#39;, 12)</span>
-<span class="go">(&#39;logical_ties_produced&#39;, 24)</span>
-<span class="go">(&#39;talea_weight_consumed&#39;, 96)</span>
+<span class="go">('durations_consumed', 12)</span>
+<span class="go">('logical_ties_produced', 24)</span>
+<span class="go">('talea_weight_consumed', 96)</span>
 </pre></div>
 </div>
 </div>
@@ -331,9 +330,9 @@ as shown in output <code class="docutils literal notranslate"><span class="pre">
   <div role="contentinfo">
     <p>
         
-        &copy; Copyright 2008-2025, Trevor Bača.
+        &copy; Copyright 2008-2027, Trevor Bača.
       <span class="lastupdated">
-        Last updated on Oct 31, 2025.
+        Last updated on Jan 01, 2027.
       </span>
 
     </p>

@@ -5,21 +5,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>rmakers.docs &mdash; rmakers  documentation</title>
+  <title>rmakers.docs &mdash; rmakers 4.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/abjad.css?v=582143d1" />
       <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
       <link rel="stylesheet" type="text/css" href="../../_static/uqbar.css?v=e6773f5c" />
 
   
-    <link rel="canonical" href="https://abjad.github.io/rmakers_modules/rmakers/docs.html"/>
+    <link rel="canonical" href="https://abjad.github.io/rmakers/_modules/rmakers/docs.html" />
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="../../_static/doctools.js?v=9bcbadda"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-      <script src="../../_static/ga.js"></script>
+      <script src="../../_static/documentation_options.js?v=9f5556dd"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../_static/toggleprompt.js?v=5801b3bb"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -30,11 +29,11 @@
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #BB2299" >
+        <div class="wy-side-nav-search"  style="background: #004488" >
 
 
     <a href="../../index.html" class="icon icon-home" alt="Documentation
-    Home"> rmakers 3.31
+    Home"> rmakers 4.0
 
 
 
@@ -61,7 +60,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #BB2299" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #004488" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="../../index.html">rmakers</a>
       </nav>
@@ -100,9 +99,9 @@
     <span class="n">voice</span><span class="p">:</span> <span class="n">abjad</span><span class="o">.</span><span class="n">Voice</span><span class="p">,</span>
     <span class="n">time_signatures</span><span class="p">:</span> <span class="n">collections</span><span class="o">.</span><span class="n">abc</span><span class="o">.</span><span class="n">Iterable</span><span class="p">[</span><span class="n">abjad</span><span class="o">.</span><span class="n">TimeSignature</span><span class="p">],</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Attaches ``time_signatures`` to leaves in ``voice``.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">assert</span> <span class="nb">all</span><span class="p">(</span><span class="nb">isinstance</span><span class="p">(</span><span class="n">_</span><span class="p">,</span> <span class="n">abjad</span><span class="o">.</span><span class="n">TimeSignature</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">time_signatures</span><span class="p">)</span>
     <span class="n">leaves</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">select</span><span class="o">.</span><span class="n">leaves</span><span class="p">(</span><span class="n">voice</span><span class="p">,</span> <span class="n">grace</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
     <span class="n">durations</span> <span class="o">=</span> <span class="p">[</span><span class="n">_</span><span class="o">.</span><span class="n">duration</span><span class="p">()</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">time_signatures</span><span class="p">]</span>
@@ -125,19 +124,19 @@
     <span class="o">*</span><span class="p">,</span>
     <span class="n">includes</span><span class="p">:</span> <span class="n">collections</span><span class="o">.</span><span class="n">abc</span><span class="o">.</span><span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">abjad</span><span class="o">.</span><span class="n">LilyPondFile</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Makes example LilyPond file.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">assert</span> <span class="n">_is_component_list</span><span class="p">(</span><span class="n">components</span><span class="p">),</span> <span class="nb">repr</span><span class="p">(</span><span class="n">components</span><span class="p">)</span>
     <span class="k">assert</span> <span class="n">_is_time_signature_list</span><span class="p">(</span><span class="n">time_signatures</span><span class="p">),</span> <span class="nb">repr</span><span class="p">(</span><span class="n">time_signatures</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">includes</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
         <span class="n">includes</span> <span class="o">=</span> <span class="p">[]</span>
     <span class="k">assert</span> <span class="nb">all</span><span class="p">(</span><span class="nb">isinstance</span><span class="p">(</span><span class="n">_</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">includes</span><span class="p">),</span> <span class="nb">repr</span><span class="p">(</span><span class="n">includes</span><span class="p">)</span>
     <span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">illustrators</span><span class="o">.</span><span class="n">components</span><span class="p">(</span><span class="n">components</span><span class="p">,</span> <span class="n">time_signatures</span><span class="p">)</span>
-    <span class="n">includes</span> <span class="o">=</span> <span class="p">[</span><span class="sa">rf</span><span class="s1">&#39;\include &quot;</span><span class="si">{</span><span class="n">_</span><span class="si">}</span><span class="s1">&quot;&#39;</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">includes</span><span class="p">]</span>
+    <span class="n">includes</span> <span class="o">=</span> <span class="p">[</span><span class="sa">rf</span><span class="s1">'\include "</span><span class="si">{</span><span class="n">_</span><span class="si">}</span><span class="s1">"'</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">includes</span><span class="p">]</span>
     <span class="n">lilypond_file</span><span class="o">.</span><span class="n">items</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="n">includes</span>
-    <span class="n">staff</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">&quot;Staff&quot;</span><span class="p">]</span>
-    <span class="n">staff</span><span class="o">.</span><span class="n">set_lilypond_type</span><span class="p">(</span><span class="s2">&quot;RhythmicStaff&quot;</span><span class="p">)</span>
+    <span class="n">staff</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">"Staff"</span><span class="p">]</span>
+    <span class="n">staff</span><span class="o">.</span><span class="n">set_lilypond_type</span><span class="p">(</span><span class="s2">"RhythmicStaff"</span><span class="p">)</span>
     <span class="n">abjad</span><span class="o">.</span><span class="n">override</span><span class="p">(</span><span class="n">staff</span><span class="p">)</span><span class="o">.</span><span class="n">Clef</span><span class="o">.</span><span class="n">stencil</span> <span class="o">=</span> <span class="kc">False</span>
     <span class="k">return</span> <span class="n">lilypond_file</span></div>
 
@@ -148,9 +147,9 @@
 <span class="k">def</span><span class="w"> </span><span class="nf">make_time_signatures</span><span class="p">(</span>
     <span class="n">pairs</span><span class="p">:</span> <span class="n">collections</span><span class="o">.</span><span class="n">abc</span><span class="o">.</span><span class="n">Iterable</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]],</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">abjad</span><span class="o">.</span><span class="n">TimeSignature</span><span class="p">]:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Makes time signatures from ``pairs``.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">assert</span> <span class="nb">all</span><span class="p">(</span><span class="nb">isinstance</span><span class="p">(</span><span class="n">_</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">pairs</span><span class="p">),</span> <span class="nb">repr</span><span class="p">(</span><span class="n">pairs</span><span class="p">)</span>
     <span class="k">return</span> <span class="p">[</span><span class="n">abjad</span><span class="o">.</span><span class="n">TimeSignature</span><span class="p">(</span><span class="n">_</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">pairs</span><span class="p">]</span></div>
 
@@ -169,9 +168,9 @@
   <div role="contentinfo">
     <p>
         
-        &copy; Copyright 2008-2025, Trevor Bača.
+        &copy; Copyright 2008-2027, Trevor Bača.
       <span class="lastupdated">
-        Last updated on Oct 31, 2025.
+        Last updated on Jan 01, 2027.
       </span>
 
     </p>

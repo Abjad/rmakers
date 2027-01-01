@@ -6,21 +6,20 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>regression &mdash; rmakers  documentation</title>
+  <title>regression &mdash; rmakers 4.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/abjad.css?v=582143d1" />
       <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
       <link rel="stylesheet" type="text/css" href="../../_static/uqbar.css?v=e6773f5c" />
 
   
-    <link rel="canonical" href="https://abjad.github.io/rmakersapi/rmakers/regression.html"/>
+    <link rel="canonical" href="https://abjad.github.io/rmakers/api/rmakers/regression.html" />
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
-      <script src="../../_static/doctools.js?v=9bcbadda"></script>
-      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-      <script src="../../_static/ga.js"></script>
+      <script src="../../_static/documentation_options.js?v=9f5556dd"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../../_static/toggleprompt.js?v=5801b3bb"></script>
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
@@ -33,11 +32,11 @@
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #BB2299" >
+        <div class="wy-side-nav-search"  style="background: #004488" >
 
 
     <a href="../../index.html" class="icon icon-home" alt="Documentation
-    Home"> rmakers 3.31
+    Home"> rmakers 4.0
 
 
 
@@ -64,7 +63,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #BB2299" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #004488" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="../../index.html">rmakers</a>
       </nav>
@@ -107,7 +106,7 @@ true:</p>
 <span class="gp">... </span>    <span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">rmakers</span><span class="o">.</span><span class="n">docs</span><span class="o">.</span><span class="n">make_example_lilypond_file</span><span class="p">(</span>
 <span class="gp">... </span>        <span class="n">tuplets</span><span class="p">,</span> <span class="n">time_signatures</span>
 <span class="gp">... </span>    <span class="p">)</span>
-<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">&quot;Voice&quot;</span><span class="p">]</span>
+<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">"Voice"</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">leaf_lists</span> <span class="o">=</span> <span class="p">[</span><span class="n">_</span><span class="p">[:]</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">tuplets</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">attach_beams_to_runs_by_leaf_list</span><span class="p">(</span><span class="n">leaf_lists</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">extract_trivial_tuplets</span><span class="p">(</span><span class="n">tuplets</span><span class="p">)</span>
@@ -119,11 +118,11 @@ true:</p>
 </div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">make_lilypond_file</span><span class="p">(</span><span class="n">pairs</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-764cad04bdb2338c01c138baf0cc35bb3717dceee9353de7570795a5b8385d5c.ly"><img src="../../_images/lilypond-764cad04bdb2338c01c138baf0cc35bb3717dceee9353de7570795a5b8385d5c.cropped.svg"/></a>
+    <a href="../../_images/lilypond-4c5eb1b5368f211ec6c5bbeadb6ecd79c789efb180672810aa8c3a6edb5e2db0.ly"><img src="../../_images/lilypond-4c5eb1b5368f211ec6c5bbeadb6ecd79c789efb180672810aa8c3a6edb5e2db0.cropped.svg"/></a>
 </div></div>
 <div class="example docutils container">
 <p>REGRESSION. End counts leave 5-durated tie in tact:</p>
@@ -134,7 +133,7 @@ true:</p>
 <span class="gp">... </span>    <span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">rmakers</span><span class="o">.</span><span class="n">docs</span><span class="o">.</span><span class="n">make_example_lilypond_file</span><span class="p">(</span>
 <span class="gp">... </span>        <span class="n">tuplets</span><span class="p">,</span> <span class="n">time_signatures</span>
 <span class="gp">... </span>    <span class="p">)</span>
-<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">&quot;Voice&quot;</span><span class="p">]</span>
+<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">"Voice"</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">leaf_lists</span> <span class="o">=</span> <span class="p">[</span><span class="n">_</span><span class="p">[:]</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">tuplets</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">attach_beams_to_runs_by_leaf_list</span><span class="p">(</span><span class="n">leaf_lists</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">extract_trivial_tuplets</span><span class="p">(</span><span class="n">tuplets</span><span class="p">)</span>
@@ -144,11 +143,11 @@ true:</p>
 </div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">make_lilypond_file</span><span class="p">(</span><span class="n">pairs</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-106b1641ad79be351351c93f1d94e8b4ba362e952a1fd1b009a0ce162b7ea65c.ly"><img src="../../_images/lilypond-106b1641ad79be351351c93f1d94e8b4ba362e952a1fd1b009a0ce162b7ea65c.cropped.svg"/></a>
+    <a href="../../_images/lilypond-2db45838398c219c0acd215b58b21269eea3b785d7e1eeea5e5cc9f04dd774b4.ly"><img src="../../_images/lilypond-2db45838398c219c0acd215b58b21269eea3b785d7e1eeea5e5cc9f04dd774b4.cropped.svg"/></a>
 </div></div>
 <div class="example docutils container">
 <p>REGRESSION. Works when talea advances by period of talea:</p>
@@ -178,7 +177,7 @@ contain multiple ties:</p>
 <span class="gp">... </span>    <span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">rmakers</span><span class="o">.</span><span class="n">docs</span><span class="o">.</span><span class="n">make_example_lilypond_file</span><span class="p">(</span>
 <span class="gp">... </span>        <span class="n">tuplets</span><span class="p">,</span> <span class="n">time_signatures</span>
 <span class="gp">... </span>    <span class="p">)</span>
-<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">&quot;Voice&quot;</span><span class="p">]</span>
+<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">"Voice"</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">trivialize_tuplets</span><span class="p">(</span><span class="n">tuplets</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">leaves</span> <span class="o">=</span> <span class="p">[</span><span class="n">abjad</span><span class="o">.</span><span class="n">select</span><span class="o">.</span><span class="n">leaf</span><span class="p">(</span><span class="n">_</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">tuplets</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]]</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">attach_ties_to_pleaves</span><span class="p">(</span><span class="n">leaves</span><span class="p">)</span>
@@ -191,11 +190,11 @@ contain multiple ties:</p>
 </div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">make_lilypond_file</span><span class="p">(</span><span class="n">pairs</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-8a070112410fe6b880416bf1b3effd518401d314c8c882d9ea399f3b07bd12e2.ly"><img src="../../_images/lilypond-8a070112410fe6b880416bf1b3effd518401d314c8c882d9ea399f3b07bd12e2.cropped.svg"/></a>
+    <a href="../../_images/lilypond-1d191950c54472acabd355b6f7f2d0fb412bdecef4a498a39cc81323ed6a560f.ly"><img src="../../_images/lilypond-1d191950c54472acabd355b6f7f2d0fb412bdecef4a498a39cc81323ed6a560f.cropped.svg"/></a>
 </div><p>REGRESSION #907b. Rewrites trivializable tuplets even when tuplets
 contain very long ties:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">make_lilypond_file</span><span class="p">(</span><span class="n">pairs</span><span class="p">):</span>
@@ -207,7 +206,7 @@ contain very long ties:</p>
 <span class="gp">... </span>    <span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">rmakers</span><span class="o">.</span><span class="n">docs</span><span class="o">.</span><span class="n">make_example_lilypond_file</span><span class="p">(</span>
 <span class="gp">... </span>        <span class="n">tuplets</span><span class="p">,</span> <span class="n">time_signatures</span>
 <span class="gp">... </span>    <span class="p">)</span>
-<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">&quot;Voice&quot;</span><span class="p">]</span>
+<span class="gp">... </span>    <span class="n">voice</span> <span class="o">=</span> <span class="n">lilypond_file</span><span class="p">[</span><span class="s2">"Voice"</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">trivialize_tuplets</span><span class="p">(</span><span class="n">tuplets</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">notes</span> <span class="o">=</span> <span class="n">abjad</span><span class="o">.</span><span class="n">select</span><span class="o">.</span><span class="n">notes</span><span class="p">(</span><span class="n">voice</span><span class="p">)[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
 <span class="gp">... </span>    <span class="n">rmakers</span><span class="o">.</span><span class="n">attach_ties_to_pleaves</span><span class="p">(</span><span class="n">notes</span><span class="p">)</span>
@@ -220,11 +219,11 @@ contain very long ties:</p>
 </div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lilypond_file</span> <span class="o">=</span> <span class="n">make_lilypond_file</span><span class="p">(</span><span class="n">pairs</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>  
+<span class="gp">&gt;&gt;&gt; </span><span class="n">abjad</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="n">lilypond_file</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="uqbar-book">
-    <a href="../../_images/lilypond-2ceff0e98c92194dcb95cb724891e68ff14987331f17aea82a7900048670962b.ly"><img src="../../_images/lilypond-2ceff0e98c92194dcb95cb724891e68ff14987331f17aea82a7900048670962b.cropped.svg"/></a>
+    <a href="../../_images/lilypond-16bda7de8df771c690d6d84bae75c092e3fe0d7edfeca9c2e1342d8644c064b0.ly"><img src="../../_images/lilypond-16bda7de8df771c690d6d84bae75c092e3fe0d7edfeca9c2e1342d8644c064b0.cropped.svg"/></a>
 </div></div>
 </dd></dl>
 
@@ -254,9 +253,9 @@ contain very long ties:</p>
   <div role="contentinfo">
     <p>
         
-        &copy; Copyright 2008-2025, Trevor Bača.
+        &copy; Copyright 2008-2027, Trevor Bača.
       <span class="lastupdated">
-        Last updated on Oct 31, 2025.
+        Last updated on Jan 01, 2027.
       </span>
 
     </p>
