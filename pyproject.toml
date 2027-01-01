@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rmakers"
-version = "3.31"
+version = "4.0"
 description = "rmakers extends Abjad with tools for rhythm construction."
 authors = [ { name = "Trevor Bača", email = "trevor.baca@gmail.com" } ]
 license = "MIT"
@@ -19,11 +19,11 @@ classifiers = [
     "Topic :: Artistic Software"
 ]
 dependencies = [
-    "abjad>=3.31"
+    "abjad>=4.0"
 ]
 
 [project.urls]
-Homepage = "http://rmakers.github.io"
+Homepage = "https://abjad.github.io/rmakers/"
 
 [tool.pytest.ini_options]
 addopts = "--doctest-modules"
