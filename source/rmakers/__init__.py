@@ -50,7 +50,6 @@ from .makers import (
 
 __all__ = [
     "__version__",
-    "__version_info__",
     "Incise",
     "Interpolation",
     "Spelling",
@@ -65,7 +64,6 @@ __all__ = [
     "make_even_division_tuplets",
     "extract_rest_filled_tuplets",
     "extract_trivial_tuplets",
-    "hide_trivial",
     "make_incised_tuplets",
     "make_accelerandi",
     "make_notes_with_dmps",

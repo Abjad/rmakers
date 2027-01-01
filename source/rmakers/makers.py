@@ -2917,7 +2917,6 @@ def make_notes_with_dmps(
                         c'1 * 3/16
                         \time 5/8
                         c'1 * 5/8
-                        #(ly:expect-warning "strange time signature found")
                         \time 1/3
                         c'1 * 1/3
                     }
@@ -2951,7 +2950,6 @@ def make_notes_with_dmps(
                         c'2 * 6/16
                         \time 5/8
                         c'2 * 10/8
-                        #(ly:expect-warning "strange time signature found")
                         \time 1/3
                         c'2 * 2/3
                     }
@@ -2985,7 +2983,6 @@ def make_notes_with_dmps(
                         c'4 * 12/16
                         \time 5/8
                         c'4 * 20/8
-                        #(ly:expect-warning "strange time signature found")
                         \time 1/3
                         c'4 * 4/3
                     }
